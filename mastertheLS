@@ -1,0 +1,2 @@
+#!/bin/bash
+ls --ignore=".*" -1tup | paste -sd,
