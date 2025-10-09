@@ -6,4 +6,5 @@ func StrRev(s string) string {
 		char = s[i]
 		newStr += string(char)
 	}
+	return newStr
 }
