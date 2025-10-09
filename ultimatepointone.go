@@ -1,9 +1,6 @@
-package piscine
+package main
+
+import "fmt"
 
 func UltimatePointOne(n ***int) {
-	bvalue:= *n
-	aAddress:= bvalue
-	aValue := *aAddress
-	aValue = 1
-	return aValue
-}
+	***n = 1
