@@ -2,7 +2,7 @@ package piscine
 
 func StrLen(s string) int {
   runeCount:= 0
-  for i:= 0; i < len(s); i++ {
+  for range s {
     runeCount++
   }
   return runeCount
