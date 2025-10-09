@@ -1,5 +1,8 @@
 package piscine
 
 func UltimatePointOne(n ***int) {
-	***n = 1
+	bAddress:= *n
+	aAddress:= *bAdress
+	aAddress = 1
 }
+
