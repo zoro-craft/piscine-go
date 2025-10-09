@@ -4,5 +4,6 @@ func UltimatePointOne(n ***int) {
 	bvalue:= *n
 	aAddress:= bvalue
 	aValue := *aAddress
-	return aValue = 1
+	aValue = 1
+	return aValue
 }
