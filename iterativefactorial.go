@@ -5,7 +5,7 @@ func IterativeFactorial(nb int) int {
 		return 0
 	}
 	num := 1
-	for i := 1; i < nb; i++ {
+	for i := 2; i <= nb; i++ {
 		num *= i
 	}
 	return num
