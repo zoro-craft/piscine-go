@@ -7,7 +7,7 @@ func FindNextPrime(nb int) int {
 	isPrime := false
 	for i := nb; !isPrime; i++ {
 		temp := true
-		for j := 2; j < nb; j++ {
+		for j := 2; j < i; j++ {
 			if i%j == 0 {
 				temp = false
 			}
