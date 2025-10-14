@@ -1,4 +1,4 @@
-package pi8scine
+package piscine
 
 func FindNextPrime(nb int) int {
 	if nb <= 2 {
