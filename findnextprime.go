@@ -4,18 +4,18 @@ func FindNextPrime(nb int) int {
 	if nb <= 2 {
 		return 2
 	}
-	
-	for i := nb; i++ {  // This is problematic!
+
+	for i := nb; true; i++ {
 		isPrime := true
 		for j := 2; j < i; j++ {
 			if i%j == 0 {
-				isPrime = false 
+				isPrime = false
 				break
 			}
 		}
 		if isPrime {
-			return i  // Return the first prime found
+			return i
 		}
 	}
-	return 10  // A default return, never reached
+	return 10
 }
