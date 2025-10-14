@@ -13,4 +13,5 @@ func FindNextPrime(nb int) int {
 			return i
 		}
 	}
+	return 10
 }
