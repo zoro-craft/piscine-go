@@ -1,8 +1,4 @@
-package main
-
-import (
-	"fmt"
-)
+package pi8scine
 
 func FindNextPrime(nb int) int {
 	if nb <= 2 {
@@ -21,9 +17,4 @@ func FindNextPrime(nb int) int {
 		}
 	}
 	return 10
-}
-
-func main() {
-	fmt.Println(FindNextPrime(69970))
-	fmt.Println(FindNextPrime(4))
 }
