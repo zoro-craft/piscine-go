@@ -42,5 +42,7 @@ func main() {
 			z01.PrintRune(' ')
 		}
 	}
-	z01.PrintRune('\n')
+	if len(args) > 0 {
+		z01.PrintRune('\n')
+	}
 }
