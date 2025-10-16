@@ -1,8 +1,8 @@
 package main
 
 import (
-	"github.com/01-edu/z01" //z01.PrintRune
-	"os"                    //os.Args
+	"github.com/01-edu/z01"
+	"os"
 )
 
 func main() {
