@@ -2,8 +2,11 @@ package piscine
 
 func ConcatParams(args []string) string {
 	str := ""
-	for _, arg := range args {
-		str += arg + "\n"
+	for i, arg := range args {
+		str += arg
+		if i != len(args)-1 {
+			str += "\n"
+		}
 	}
 	return str
 }
