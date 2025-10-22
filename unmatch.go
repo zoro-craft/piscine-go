@@ -1,7 +1,6 @@
 package piscine
 
 func Unmatch(a []int) int {
-
 	for _, num1 := range a {
 		counter := 0
 		for _, num2 := range a {
