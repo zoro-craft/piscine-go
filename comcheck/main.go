@@ -15,6 +15,7 @@ func main() {
 		for _, str := range strs {
 			if arg == str {
 				fmt.Println("Alert!!!")
+				return
 			}
 		}
 	}
