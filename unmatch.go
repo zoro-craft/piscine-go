@@ -7,11 +7,10 @@ func Unmatch(a []int) int {
 			if num1 == num2 {
 				counter++
 			}
-			if counter >= 2 {
-				break
-			}
 		}
-		if counter < 2 {
+		if counter >= 2 && counter%2 == 0 {
+			continue
+		} else {
 			return num1
 		}
 	}
