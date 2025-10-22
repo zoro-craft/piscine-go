@@ -2,7 +2,6 @@ package piscine
 
 func ShoppingSummaryCounter(str string) map[string]int {
 	summary := make(map[string]int)
-	//collect words
 	words := []string{}
 	temp := []rune{}
 	for _, char := range str {
