@@ -1,8 +1,8 @@
 package main
 
 import (
-	"fmt" //fmt.Println
-	"os"  //os.Args
+	"fmt"
+	"os"
 )
 
 func main() {
