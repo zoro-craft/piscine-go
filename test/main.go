@@ -6,6 +6,6 @@ import (
 )
 
 func main() {
-	fmt.Println(piscine.AppendRange(5, 10))
-	fmt.Println(piscine.AppendRange(10, 5))
+	steps := piscine.CollatzCountdown(12)
+	fmt.Println(steps)
 }
