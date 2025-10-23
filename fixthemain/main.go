@@ -37,9 +37,7 @@ func OpenDoor(ptrDoor *Door) {
 func main() {
 	door := &Door{}
 	OpenDoor(door)
-	if IsDoorClose(door) {
-		OpenDoor(door)
-	}
+	IsDoorClose(door)
 	if IsDoorOpen(*door) {
 		CloseDoor(door)
 	}
