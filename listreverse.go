@@ -1,4 +1,4 @@
-Headpackage piscine
+package piscine
 
 func ListReverse(l *List) {
 	var pre *NodeL
