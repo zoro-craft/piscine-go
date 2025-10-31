@@ -1,10 +1,35 @@
 package piscine
 
-func Subtract3_node(node *NodeL) {
+func IsPositiveNode(node *NodeL) bool {
 	switch node.Data.(type) {
 	case int:
-		node.Data = node.Data.(int) - 3
-	case string:
-		node.Data = node.Data.(string) + "-3"
+		return node.Data.(int) > 0
+	case float32:
+		return node.Data.(float32) > 0
+	case float64:
+		return node.Data.(float64) > 0
+	case byte:
+		return node.Data.(byte) > 0
+	default:
+		return false
+	}
+}
+
+func IsAlNode(node *NodeL) bool {
+	switch node.Data.(type) {
+	case int, float32, float64, byte:
+		return false
+	default:
+		return true
+	}
+}
+
+func ListForEachIf(l *List, f func(*NodeL), cond func(*NodeL) bool) {
+	it := l.Head
+	for it != nil {
+		if cond(it) {
+			f(it)
+		}
+		it = it.Next
 	}
 }
